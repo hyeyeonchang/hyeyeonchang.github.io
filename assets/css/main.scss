@@ -55,3 +55,8 @@ body {
 .profile .more-info {
   font-family: inherit;
 }
+
+/* Publication year headings: darker than the default divider color */
+.publications h2.bibliography {
+  color: var(--global-text-color-light);
+}
