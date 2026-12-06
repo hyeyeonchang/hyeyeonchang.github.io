@@ -33,14 +33,14 @@
 @use "teachings";
 @use "typograms";
 
-/* Site theme color: Deep Ocean Teal (overrides the default purple) */
+/* Site theme color: Aurora Green (overrides the default purple) */
 :root {
-  --global-theme-color: #245d70;
-  --global-hover-color: #245d70;
-  --global-code-bg-color: rgba(36, 93, 112, 0.05);
+  --global-theme-color: #008577;
+  --global-hover-color: #008577;
+  --global-code-bg-color: rgba(0, 133, 119, 0.05);
 }
 
 html[data-theme="dark"] {
-  --global-theme-color: #5ba3b8;
-  --global-hover-color: #5ba3b8;
+  --global-theme-color: #4cc3ad;
+  --global-hover-color: #4cc3ad;
 }
