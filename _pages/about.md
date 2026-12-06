@@ -40,4 +40,4 @@ My research interests include:
 - Space weather monitoring
 - GNSS signal integrity and satellite navigation
 
-I received my B.E. and Ph.D. in Aerospace Engineering from the Korea Advanced Institute of Science and Technology (KAIST).
+I received my B.E. and Ph.D. in [Aerospace Engineering](https://ae.kaist.ac.kr/) from the [Korea Advanced Institute of Science and Technology (KAIST)](https://www.kaist.ac.kr/en/).
