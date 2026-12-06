@@ -28,7 +28,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Research Associate in the Ann and H. J. Smead Department of Aerospace Engineering Sciences at the University of Colorado Boulder, working with Prof. Jade Morton in the [Satellite Navigation and Sensing Laboratory](https://gnssrange.com/).
+I am a Research Associate in the [Ann and H. J. Smead Department of Aerospace Engineering Sciences](https://www.colorado.edu/aerospace/) at the [University of Colorado Boulder](https://www.colorado.edu/), working with Prof. Jade Morton in the [Satellite Navigation and Sensing Laboratory](https://gnssrange.com/).
 
 My research focuses on Global Navigation Satellite System (GNSS)-based remote sensing, ionospheric physics, space weather, and satellite navigation. I am particularly interested in developing innovative satellite-based sensing techniques to advance our understanding of the near-Earth space environment and improve the reliability of satellite navigation systems.
 
