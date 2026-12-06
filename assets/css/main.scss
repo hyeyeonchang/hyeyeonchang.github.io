@@ -50,3 +50,8 @@ body {
   font-family: "Source Sans 3", Roboto, sans-serif;
   font-weight: 400;
 }
+
+/* Profile info under the photo: use the site font instead of monospace */
+.profile .more-info {
+  font-family: inherit;
+}
