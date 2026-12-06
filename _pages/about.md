@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Research Associate | <a href="https://www.colorado.edu/aerospace/">University of Colorado Boulder</a>
+subtitle: Research Associate | <a href="https://www.colorado.edu/aerospace/">Ann and H. J. Smead Department of Aerospace Engineering Sciences</a>, <a href="https://www.colorado.edu/">University of Colorado Boulder</a>
 
 profile:
   align: right
