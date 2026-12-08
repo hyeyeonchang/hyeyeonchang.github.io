@@ -17,7 +17,7 @@ cv:
     Education:
       - institution: Korea Advanced Institute of Science and Technology (KAIST)
         url: https://ae.kaist.ac.kr/
-        location: Daejeon, Republic of Korea
+        location: Republic of Korea
         area: Aerospace Engineering
         studyType: Ph.D.
         start_date: 2016-03
@@ -26,7 +26,7 @@ cv:
           - "Thesis: GNSS RO ionospheric electron density retrieval through multi-antenna-based data filling"
       - institution: Korea Advanced Institute of Science and Technology (KAIST)
         url: https://ae.kaist.ac.kr/
-        location: Daejeon, Republic of Korea
+        location: Republic of Korea
         area: Aerospace Engineering
         studyType: B.S.
         start_date: 2012-02
