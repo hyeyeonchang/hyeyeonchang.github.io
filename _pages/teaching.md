@@ -2,14 +2,21 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description: Guest lectures and invited talks
 nav: true
 nav_order: 6
-calendar: true
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## Guest Lectures
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+- **Preliminary Assessment of Scintillation Data from PlanetiQ and Spire Global RO Satellites**<br>
+  ASEN 6092, University of Colorado Boulder, Boulder, USA, April 2025
 
-{% include courses.liquid %}
+## Invited Talks
+
+- **Analysis of Grazing Angle Reflection Events Observed by Commercial Small Satellites**<br>
+  KAIST, Daejeon, South Korea, December 2025
+- **Exploring the Earth's Ionosphere Using GNSS Remote Sensing with LEO Small Satellites**<br>
+  Kyung Hee University, Yongin, South Korea, December 2025
+- **The Ionospheric Studies**<br>
+  KAIST, Daejeon, South Korea, February 2024
