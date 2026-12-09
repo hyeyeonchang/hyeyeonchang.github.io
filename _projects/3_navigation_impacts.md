@@ -15,12 +15,12 @@ I quantify these effects and translate ionospheric knowledge into requirements f
 
 ### Augmentation systems
 
-I assessed ionospheric spatial decorrelation for ground-based augmentation system (GBAS) operations in the Brazilian region {% cite chang2019gbas chang2021gbas %}.
+I assessed ionospheric spatial decorrelation for ground-based augmentation system (GBAS) operations in the Brazilian region {% nocite chang2019gbas chang2021gbas %}([Chang et al., 2019](#chang2019gbas); [Chang et al., 2021](https://doi.org/10.1002/navi.418)).
 
 ### Scintillation and signal disturbances
 
-I contributed to modeling deep signal fading under ionospheric scintillation and assessing the availability of dual-frequency GNSS-based aviation {% cite sun2020dualfreq sun2021markov %}.
-I also work on detecting and classifying signal disturbances in GNSS measurements from LEO satellites {% cite wu2024disturbance %}.
+I contributed to modeling deep signal fading under ionospheric scintillation and assessing the availability of dual-frequency GNSS-based aviation {% nocite sun2020dualfreq sun2021markov %}([Sun et al., 2020](#sun2020dualfreq); [Sun et al., 2021](https://doi.org/10.1029/2020SW002655)).
+I also work on detecting and classifying signal disturbances in GNSS measurements from LEO satellites {% nocite wu2024disturbance %}([Wu et al., 2024](#wu2024disturbance)).
 
 ### Looking ahead
 

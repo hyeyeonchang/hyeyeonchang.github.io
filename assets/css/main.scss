@@ -60,3 +60,8 @@ body {
 .publications h2.bibliography {
   color: var(--global-text-color-light);
 }
+
+/* Keep citation targets visible below the fixed navbar */
+.publications [id] {
+  scroll-margin-top: 80px;
+}
